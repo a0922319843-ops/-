@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="zh-Hant">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>極速美學：傳奇超跑展示網</title>
+		<link rel="preconnect" href="https://fonts.googleapis.com">
+		<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+		<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;900&display=swap" rel="stylesheet">
+		<script src="https://cdn.tailwindcss.com"></script>
+		<script>
+			tailwind.config = {
+				theme: {
+					extend: {
+						colors: {
+							racingred: '#E50914',
+							neon: '#CCFF00'
+						},
+						fontFamily: {
+							display: ['Montserrat', 'sans-serif']
+						}
+					}
+				}
+			}
+		</script>
+		<style>
+			html,body,#app{height:100%;}
+			.hero-bg{background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1950&q=80');background-size:cover;background-position:center;}
+			.glass {
+				backdrop-filter: blur(6px);
+			}
+		</style>
+	</head>
+	<body class="bg-[#121212] text-white font-display leading-relaxed">
+		<div id="app">
+
+			<!-- Navbar -->
+			<header id="navbar" class="fixed w-full z-40 transition-all duration-300">
+				<nav class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+					<div class="flex items-center gap-3">
+						<div class="text-xl font-black tracking-wide">VELOCITY</div>
+					</div>
+					<ul class="hidden md:flex gap-6 items-center text-sm">
+						<li><a href="#home" class="hover:text-racingred">首頁</a></li>
+						<li><a href="#cars" class="hover:text-racingred">傳奇車款</a></li>
+						<li><a href="#performance" class="hover:text-racingred">性能解密</a></li>
+						<li><a href="#audio" class="hover:text-racingred">引擎聲浪</a></li>
+						<li><a href="#contact" class="hover:text-racingred">聯絡我們</a></li>
+					</ul>
+					<button id="mobile-toggle" class="md:hidden">☰</button>
+				</nav>
+			</header>
+
+			<!-- Mobile menu placeholder -->
+			<div id="mobile-menu" class="md:hidden fixed top-16 right-4 bg-black/60 p-4 rounded glass hidden">
+				<a href="#cars" class="block py-2">傳奇車款</a>
+				<a href="#performance" class="block py-2">性能解密</a>
+				<a href="#audio" class="block py-2">引擎聲浪</a>
+				<a href="#contact" class="block py-2">聯絡我們</a>
+			</div>
+
+			<!-- Hero -->
+			<main id="home" class="hero-bg relative h-screen flex items-center">
+				<div class="absolute inset-0 bg-black/60"></div>
+				<div class="max-w-6xl mx-auto px-6 relative z-10 flex flex-col items-center text-center">
+					<h1 class="text-4xl md:text-6xl font-black mb-4">速度，是唯一的語言</h1>
+					<p class="text-lg md:text-2xl text-gray-300 mb-8">探索定義極限的鋼鐵藝術</p>
+					<a href="#cars" class="bg-racingred text-black px-6 py-3 rounded-full font-semibold shadow-lg hover:opacity-90 transition">進入展廳</a>
+				</div>
+			</main>
+
+			<!-- Featured Cars -->
+			<section id="cars" class="max-w-6xl mx-auto px-6 py-20">
+				<h2 class="text-3xl font-bold mb-8">傳奇車款</h2>
+				<div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+					<!-- Card 1 -->
+					<article class="group bg-[#0b0b0b] rounded-lg overflow-hidden transform transition hover:scale-105 hover:shadow-2xl">
+						<div class="h-48 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1503736334956-4c8f8e92946d?auto=format&fit=crop&w=1200&q=80')"></div>
+						<div class="p-6">
+							<h3 class="text-xl font-bold group-hover:text-racingred">Porsche 911 Turbo S</h3>
+							<p class="text-gray-300 mt-3">經典重製，優雅與速度共舞。</p>
+						</div>
+					</article>
+
+					<!-- Card 2 -->
+					<article class="group bg-[#0b0b0b] rounded-lg overflow-hidden transform transition hover:scale-105 hover:shadow-2xl">
+						<div class="h-48 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1549924231-f129b911e442?auto=format&fit=crop&w=1200&q=80')"></div>
+						<div class="p-6">
+							<h3 class="text-xl font-bold group-hover:text-racingred">Ferrari F8</h3>
+							<p class="text-gray-300 mt-3">爆發力與賽道基因的完美表現。</p>
+						</div>
+					</article>
+
+					<!-- Card 3 -->
+					<article class="group bg-[#0b0b0b] rounded-lg overflow-hidden transform transition hover:scale-105 hover:shadow-2xl">
+						<div class="h-48 bg-cover bg-center" style="background-image:url('https://images.unsplash.com/photo-1511919884226-fd3cad34687c?auto=format&fit=crop&w=1200&q=80')"></div>
+						<div class="p-6">
+							<h3 class="text-xl font-bold group-hover:text-racingred">Lamborghini Aventador</h3>
+							<p class="text-gray-300 mt-3">極限外型，聲浪如雷。</p>
+						</div>
+					</article>
+				</div>
+			</section>
+
+			<!-- Performance -->
+			<section id="performance" class="max-w-6xl mx-auto px-6 py-20">
+				<h2 class="text-3xl font-bold mb-8">性能解密</h2>
+				<div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
+					<div class="md:col-span-1">
+						<img src="https://images.unsplash.com/photo-1511452885604-937f4b4b1a4f?auto=format&fit=crop&w=800&q=80" alt="detail" class="rounded-lg w-full">
+					</div>
+					<div class="md:col-span-2 bg-[#0b0b0b] p-8 rounded-lg">
+						<div class="grid grid-cols-1 sm:grid-cols-3 gap-6 text-center">
+							<div>
+								<div class="text-4xl font-extrabold text-neon">2.6s</div>
+								<div class="text-gray-300 mt-2">0-100 km/h</div>
+							</div>
+							<div>
+								<div class="text-4xl font-extrabold text-neon">350 km/h</div>
+								<div class="text-gray-300 mt-2">最高時速</div>
+							</div>
+							<div>
+								<div class="text-4xl font-extrabold text-neon">720 hp</div>
+								<div class="text-gray-300 mt-2">馬力</div>
+							</div>
+						</div>
+					</div>
+				</div>
+			</section>
+
+			<!-- Audio Experience -->
+			<section id="audio" class="py-20 bg-gradient-to-b from-black/60 to-transparent">
+				<div class="max-w-4xl mx-auto px-6 text-center">
+					<h2 class="text-3xl font-bold mb-6">引擎聲浪體驗</h2>
+					<p class="text-gray-300 mb-6">按下啟動，感受鋼鐵的咆哮（音源為示意，請後續替換）。</p>
+					<button id="start-engine" class="inline-flex items-center gap-3 px-8 py-4 bg-racingred text-black font-bold rounded-full hover:opacity-95 transition">
+						<svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+							<path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 6v6l4 2" />
+						</svg>
+						Start Engine
+					</button>
+					<audio id="engine-audio">
+						<source src="#" type="audio/mpeg">
+						您的瀏覽器不支援 audio 標籤。
+					</audio>
+				</div>
+			</section>
+
+			<!-- Contact / Footer -->
+			<footer id="contact" class="bg-[#0a0a0a] py-12">
+				<div class="max-w-6xl mx-auto px-6 grid grid-cols-1 md:grid-cols-3 gap-8">
+					<div>
+						<h3 class="text-xl font-bold mb-3">加入極速俱樂部</h3>
+						<p class="text-gray-300">訂閱電子報，獲得最新展覽與活動資訊。</p>
+					</div>
+					<div class="md:col-span-2">
+						<form id="subscribe-form" class="flex flex-col sm:flex-row gap-3">
+							<input type="email" placeholder="輸入 Email" required class="flex-1 px-4 py-3 rounded bg-black/30 placeholder-gray-400 text-white" />
+							<button class="px-6 py-3 bg-neon text-black font-bold rounded">訂閱</button>
+						</form>
+						<div class="flex gap-4 mt-6">
+							<a href="#" class="text-gray-300 hover:text-white">Instagram</a>
+							<a href="#" class="text-gray-300 hover:text-white">YouTube</a>
+							<a href="#" class="text-gray-300 hover:text-white">Facebook</a>
+						</div>
+					</div>
+				</div>
+				<div class="mt-8 text-center text-sm text-gray-500">© 2026 VELOCITY. All rights reserved.</div>
+			</footer>
+
+		</div>
+
+		<script>
+			// Smooth scroll for anchor links
+			document.querySelectorAll('a[href^="#"]').forEach(a=>{
+				a.addEventListener('click', e=>{
+					const href = a.getAttribute('href');
+					if(href.startsWith('#')){
+						e.preventDefault();
+						const el = document.querySelector(href);
+						if(el) el.scrollIntoView({behavior:'smooth'});
+					}
+				})
+			})
+
+			// Navbar translucent on scroll
+			const navbar = document.getElementById('navbar');
+			window.addEventListener('scroll', ()=>{
+				if(window.scrollY > 20){
+					navbar.style.background = 'linear-gradient(180deg, rgba(0,0,0,0.6), rgba(0,0,0,0.2))';
+					navbar.classList.add('backdrop-blur');
+				} else {
+					navbar.style.background = 'transparent';
+					navbar.classList.remove('backdrop-blur');
+				}
+			})
+
+			// Mobile toggle
+			document.getElementById('mobile-toggle').addEventListener('click', ()=>{
+				document.getElementById('mobile-menu').classList.toggle('hidden');
+			})
+
+			// Fade-in on scroll
+			const io = new IntersectionObserver((entries)=>{
+				entries.forEach(e=>{
+					if(e.isIntersecting) e.target.classList.add('opacity-100','translate-y-0');
+				})
+			},{threshold:0.15});
+			document.querySelectorAll('section, article, main').forEach(el=>{
+				el.classList.add('opacity-0','translate-y-6','transition','duration-700');
+				io.observe(el);
+			});
+
+			// Engine audio control
+			const startBtn = document.getElementById('start-engine');
+			const audio = document.getElementById('engine-audio');
+			startBtn.addEventListener('click', ()=>{
+				if(!audio) return;
+				if(audio.paused){
+					audio.play().catch(()=>{alert('請先替換音檔路徑以播放聲音。')});
+					startBtn.classList.add('scale-95');
+				} else {
+					audio.pause();
+					startBtn.classList.remove('scale-95');
+				}
+			})
+
+			// Subscribe form
+			document.getElementById('subscribe-form').addEventListener('submit', (e)=>{
+				e.preventDefault();
+				alert('感謝訂閱！（此為示範，尚未連接後端）');
+				e.target.reset();
+			})
+		</script>
+	</body>
+</html>
